@@ -9,7 +9,7 @@
 <img src="https://skillicons.dev/icons?i=python,c,cpp,swift,golang,postgresql,linux,apple,windows,html,css,js,react,git,vscode,github,k8s,docker&perline=9" />
 </div>
 
-### 贡献统计卡片
+### Contribution Stats
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=5H2ydrogen&theme=tokyonight" alt="5H2ydrogen 的 GitHub 贡献统计" width="32%" />
@@ -17,7 +17,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=5H2ydrogen&theme=tokyonight" alt="按提交次数统计的常用语言" width="32%" />
 </div>
 
-### Snake 贡献动画
+### Snake Animation
 
 <div align="center">
   <picture>
@@ -26,7 +26,7 @@
   </picture>
 </div>
 
-### 贡献趋势与 3D 贡献图
+### 3D Contribution Graph
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=5H2ydrogen&theme=tokyonight" alt="5H2ydrogen 过去一年的贡献趋势" width="100%" />
@@ -37,5 +37,3 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:06B6D4&height=90&section=footer" alt="" width="100%" />
-
-<p align="center">模板设计灵感来源：© Zephyr Zhong (<a href="https://github.com/zyh3699">https://github.com/zyh3699</a>)</p>
